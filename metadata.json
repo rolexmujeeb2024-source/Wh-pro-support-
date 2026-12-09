@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Support Pro",
+  "description": "Professional WhatsApp account appeal, report drafting, and direct Gmail support preparation workspace with multi-language RTL support and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
